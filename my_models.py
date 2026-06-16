@@ -1,2 +1,6 @@
-GEMINI_PRO = "gemini-1.5-pro"
-GEMINI_FLASH = "gemini-1.5-flash"
+GEMINI_PRO = "gemini-2.5-pro"
+GEMINI_FLASH = "gemini-2.5-flash"
+NVIDIA_LLAMA_VISION = "meta/llama-3.2-90b-vision-instruct"
+NVIDIA_DEEPSEEK = "deepseek-ai/deepseek-v4-flash"
+HUGGINGFACE_GEMMA_4B = "google/gemma-4-E4B-it"
+HUGGINGFACE_GEMMA_2B = "google/gemma-4-E2B-it"

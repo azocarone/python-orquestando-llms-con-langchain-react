@@ -1,6 +1,6 @@
 # Título del proyecto
 
-2199 - Python y Gemini: Orquestando LLMs con LangChain
+Python: Orquestando LLMs con LangChain y ReAct
 
 ## 🔨 Funcionalidades del proyecto
 
